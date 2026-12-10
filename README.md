@@ -45,7 +45,7 @@
 | Project | Stack & Highlights | Status |
 | :--- | :--- | :--- |
 | [**TutedoFlow**](https://tutedoflow.pl) *(Private repo)* | Full-stack SaaS PWA for tutors & students — Node.js (`>=20`), native ESM, Firestore RBAC rules, server-side grading, HMAC Stripe webhooks, WebRTC whiteboard, 163 tests | In Progress |
-| [**Kawonia Website**](https://github.com/sabucewicz/coffehouse_web) | Multi-page static site for a local coffee & flower shop (`HTML`, `CSS`, `vanilla JS`, SEO) | In Progress |
+| [**Kawonia Website**](https://sabucewicz.github.io/coffehouse_web/) | Multi-page static site for a local coffee & flower shop (`HTML`, `CSS`, `vanilla JS`, SEO) | In Progress |
 | [**CzasoPłaca**](https://github.com/sabucewicz/czasoplaca) | Responsive PWA for live work-hour & earnings tracking with 5-week `localStorage` archive (`React`, `TypeScript`, `Vite`, `Tailwind`) | Public |
 | [**Wydatki Miesięczne**](https://github.com/sabucewicz/wydatki_app) | Lightweight mobile-first PWA for monthly category budget tracking (`HTML`, `CSS`, `JS`, cookies) | Public |
 | [**Custom Couple Dashboard**](https://github.com/sabucewicz/our_app_demo) | Cross-platform mobile app demo (`Flutter`, `Dart`, Firebase Firestore architecture) | Public |
