@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="186" viewBox="0 0 900 186" role="img" aria-label="Contribution Timeline and Streak">
+  <defs>
+    <linearGradient id="areaFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Wide Card: Weekly Contributions Graph -->
+  <rect x="0.6" y="0.6" width="548" height="184.8" rx="10" fill="#0B1016" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="24" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#38BDF8">@sabucewicz</text>
+  <text x="524" y="34" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">weekly contributions in the last year</text>
+  <line x1="36" y1="148" x2="520" y2="148" stroke="#1E293B" stroke-width="1"/>
+  <line x1="36" y1="107" x2="520" y2="107" stroke="#131C28" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 36.0,148.0 L 45.3,148.0 L 54.6,148.0 L 63.9,148.0 L 73.2,148.0 L 82.5,148.0 L 91.8,148.0 L 101.2,148.0 L 110.5,148.0 L 119.8,148.0 L 129.1,148.0 L 138.4,148.0 L 147.7,148.0 L 157.0,148.0 L 166.3,148.0 L 175.6,148.0 L 184.9,148.0 L 194.2,148.0 L 203.5,148.0 L 212.8,148.0 L 222.2,148.0 L 231.5,148.0 L 240.8,148.0 L 250.1,148.0 L 259.4,148.0 L 268.7,143.7 L 278.0,148.0 L 287.3,148.0 L 296.6,148.0 L 305.9,148.0 L 315.2,148.0 L 324.5,148.0 L 333.8,148.0 L 343.2,148.0 L 352.5,148.0 L 361.8,148.0 L 371.1,148.0 L 380.4,148.0 L 389.7,148.0 L 399.0,148.0 L 408.3,148.0 L 417.6,148.0 L 426.9,124.9 L 436.2,127.5 L 445.5,113.8 L 454.8,97.6 L 464.2,101.0 L 473.5,66.0 L 482.8,126.6 L 492.1,128.4 L 501.4,148.0 L 510.7,133.5 L 520.0,147.1 L 520,148 L 36,148 Z" fill="url(#areaFill)"/>
+  <path d="M 36.0,148.0 L 45.3,148.0 L 54.6,148.0 L 63.9,148.0 L 73.2,148.0 L 82.5,148.0 L 91.8,148.0 L 101.2,148.0 L 110.5,148.0 L 119.8,148.0 L 129.1,148.0 L 138.4,148.0 L 147.7,148.0 L 157.0,148.0 L 166.3,148.0 L 175.6,148.0 L 184.9,148.0 L 194.2,148.0 L 203.5,148.0 L 212.8,148.0 L 222.2,148.0 L 231.5,148.0 L 240.8,148.0 L 250.1,148.0 L 259.4,148.0 L 268.7,143.7 L 278.0,148.0 L 287.3,148.0 L 296.6,148.0 L 305.9,148.0 L 315.2,148.0 L 324.5,148.0 L 333.8,148.0 L 343.2,148.0 L 352.5,148.0 L 361.8,148.0 L 371.1,148.0 L 380.4,148.0 L 389.7,148.0 L 399.0,148.0 L 408.3,148.0 L 417.6,148.0 L 426.9,124.9 L 436.2,127.5 L 445.5,113.8 L 454.8,97.6 L 464.2,101.0 L 473.5,66.0 L 482.8,126.6 L 492.1,128.4 L 501.4,148.0 L 510.7,133.5 L 520.0,147.1" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linejoin="round"/>
+  <text x="36.0" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748B">14/12</text><text x="157.0" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748B">15/03</text><text x="278.0" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748B">14/06</text><text x="399.0" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748B">13/09</text><text x="520.0" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#64748B">13/12</text>
+
+  <!-- Right Card: Streak -->
+  <rect x="564" y="0.6" width="335.4" height="184.8" rx="10" fill="#0B1016" stroke="#1E3A5F" stroke-width="1.2"/>
+
+  <!-- Col 1: Total -->
+  <text x="622" y="84" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#38BDF8">372</text>
+  <text x="622" y="108" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#E2E8F0">Total</text>
+  <text x="622" y="124" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Last 12 mo</text>
+
+  <line x1="676" y1="42" x2="676" y2="146" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Col 2: Current Streak Ring -->
+  <circle cx="732" cy="82" r="34" fill="none" stroke="#1E293B" stroke-width="4.5"/>
+  <circle cx="732" cy="82" r="34" fill="none" stroke="#10B981" stroke-width="4.5" stroke-dasharray="170 220" transform="rotate(-90 732 82)"/>
+  <text x="732" y="89" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">1</text>
+  <text x="732" y="138" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38BDF8">Current Streak</text>
+
+  <line x1="788" y1="42" x2="788" y2="146" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Col 3: Longest Streak -->
+  <text x="844" y="84" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#38BDF8">10</text>
+  <text x="844" y="108" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#E2E8F0">Longest</text>
+  <text x="844" y="124" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Nov 07 – Nov 16</text>
+</svg>

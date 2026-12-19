@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="114" viewBox="0 0 900 114" role="img" aria-label="Stanisław Abucewicz — Applied CS Student, IT Support and Cybersecurity">
+  <defs>
+    <style>
+      .line1 {
+        animation: fadeInOut 9s ease-in-out infinite;
+      }
+      .cursor {
+        animation: blink 1s steps(1) infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+    <clipPath id="typeSub">
+      <rect x="150" y="72" width="600" height="28">
+        <animate attributeName="width" values="180;600" dur="1.1s" repeatCount="1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text x="450" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#38BDF8" letter-spacing="1.4">@sabucewicz · Kraków, Poland</text>
+  <text x="450" y="60" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">Hi, I'm Stanisław Abucewicz</text>
+
+  <g clip-path="url(#typeSub)">
+    <text x="450" y="92" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#10B981">Applied CS Student · IT Support &amp; Cybersecurity</text>
+  </g>
+</svg>

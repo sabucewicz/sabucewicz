@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" preserveAspectRatio="none" role="img" aria-label="Header Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F4C5C"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,0 L900,0 L900,66 C740,104 560,24 380,68 C210,108 90,46 0,72 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+      M0,0 L900,0 L900,66 C740,104 560,24 380,68 C210,108 90,46 0,72 Z;
+      M0,0 L900,0 L900,76 C720,30 530,102 360,56 C180,18 80,84 0,58 Z;
+      M0,0 L900,0 L900,66 C740,104 560,24 380,68 C210,108 90,46 0,72 Z"/>
+  </path>
+  <path d="M0,0 L900,0 L900,52 C720,88 540,14 340,54 C170,88 70,32 0,56 Z" fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0,0 L900,0 L900,52 C720,88 540,14 340,54 C170,88 70,32 0,56 Z;
+      M0,0 L900,0 L900,44 C700,18 520,84 320,44 C160,12 60,72 0,46 Z;
+      M0,0 L900,0 L900,52 C720,88 540,14 340,54 C170,88 70,32 0,56 Z"/>
+  </path>
+</svg>

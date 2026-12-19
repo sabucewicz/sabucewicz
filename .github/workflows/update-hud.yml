@@ -1,0 +1,42 @@
+name: Update Profile HUD
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_hud.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update-hud:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_hud.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/wave-top.svg assets/wave-bottom.svg assets/typing-header.svg assets/dashboard-row1.svg assets/dashboard-row2.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile dashboard"
+            git push
+          fi
