@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="Signal Divider">
+  <defs>
+    <linearGradient id="divSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pulseWin">
+      <rect x="-120" y="0" width="180" height="28">
+        <animate attributeName="x" values="-180;920" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <line x1="0" y1="14" x2="900" y2="14" stroke="#1E293B" stroke-width="1"/>
+  <path d="M0,14 L380,14 L392,14 L402,5 L412,23 L422,7 L432,20 L442,14 L900,14" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
+  <path d="M0,14 L380,14 L392,14 L402,5 L412,23 L422,7 L432,20 L442,14 L900,14" fill="none" stroke="url(#divSweep)" stroke-width="2" clip-path="url(#pulseWin)"/>
+</svg>

@@ -28,7 +28,9 @@
   <a href="https://www.linkedin.com/in/stanislaw-abucewicz/"><img src="https://img.shields.io/badge/LinkedIn-stanislaw--abucewicz-0B1016?style=for-the-badge&labelColor=0EA5E9&color=0B1016" alt="LinkedIn" /></a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/pulse-divider.svg" alt="Divider" width="100%" />
+</p>
 
 ### Credentials
 
@@ -46,31 +48,39 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/pulse-divider.svg" alt="Divider" width="100%" />
+</p>
 
 ### Projects
 
 <details open>
   <summary><strong>Web Applications</strong> <sub>4 projects</sub></summary>
 
-- [TutedoFlow](https://tutedoflow.pl) *Full-stack SaaS PWA for tutors & students (`Node.js >=20`, Firestore RBAC, server-side grading, HMAC Stripe webhooks, WebRTC whiteboard)*
-- [Kawonia Website](https://sabucewicz.github.io/coffehouse_web/) *Multi-page responsive website for a local coffee & flower shop (`HTML`, `CSS`, `JavaScript`, SEO)*
-- [CzasoPłaca](https://github.com/sabucewicz/czasoplaca) *Responsive PWA for live work-hour & earnings tracking (`React`, `TypeScript`, `Vite`, `Tailwind`)*
-- [Wydatki Miesięczne](https://github.com/sabucewicz/wydatki_app) *Mobile-first PWA for monthly category budget tracking (`HTML`, `CSS`, `JavaScript`)*
+<table>
+  <tr><td width="235"><a href="https://tutedoflow.pl"><strong>TutedoFlow</strong></a></td><td>Tutoring &amp; learning SaaS PWA</td></tr>
+  <tr><td width="235"><a href="https://sabucewicz.github.io/coffehouse_web/"><strong>Kawonia Website</strong></a></td><td>Coffee &amp; flower shop website</td></tr>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/czasoplaca"><strong>CzasoPłaca</strong></a></td><td>Work-hours &amp; pay tracker PWA</td></tr>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/wydatki_app"><strong>Wydatki Miesięczne</strong></a></td><td>Monthly expense budget tracker</td></tr>
+</table>
 
 </details>
 
 <details open>
   <summary><strong>Mobile Applications</strong> <sub>1 project</sub></summary>
 
-- [Custom Couple Dashboard](https://github.com/sabucewicz/our_app_demo) *Cross-platform mobile app demo (`Flutter`, `Dart`, Firebase Firestore)*
+<table>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/our_app_demo"><strong>Custom Couple Dashboard</strong></a></td><td>Cross-platform Flutter mobile app</td></tr>
+</table>
 
 </details>
 
 <details>
   <summary><strong>IT Support &amp; Cybersecurity</strong> <sub>Upcoming</sub></summary>
 
-- *Scripts, system administration tools, and security lab write-ups coming soon.*
+<table>
+  <tr><td width="235"><strong>Security &amp; Admin Scripts</strong></td><td>Labs &amp; tooling coming soon</td></tr>
+</table>
 
 </details>
 

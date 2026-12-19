@@ -2,13 +2,13 @@
   <defs>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0F4C5C">
-        <animate attributeName="stop-color" values="#0F4C5C;#0EA5E9;#10B981;#0F4C5C" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="stop-color" values="#0F4C5C;#0EA5E9;#10B981;#0F4C5C" dur="8s" repeatCount="indefinite"/>
       </stop>
       <stop offset="50%" stop-color="#0EA5E9">
-        <animate attributeName="stop-color" values="#0EA5E9;#10B981;#0284C7;#0EA5E9" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="stop-color" values="#0EA5E9;#10B981;#0284C7;#0EA5E9" dur="8s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" stop-color="#10B981">
-        <animate attributeName="stop-color" values="#10B981;#0F4C5C;#38BDF8;#10B981" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="stop-color" values="#10B981;#0F4C5C;#38BDF8;#10B981" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
@@ -18,13 +18,13 @@
     </linearGradient>
   </defs>
   <path d="M0,0 L900,0 L900,68 C740,108 560,22 380,72 C210,112 90,44 0,76 Z" fill="url(#waveGrad2)">
-    <animate attributeName="d" dur="6.5s" repeatCount="indefinite" values="
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
       M0,0 L900,0 L900,68 C740,108 560,22 380,72 C210,112 90,44 0,76 Z;
       M0,0 L900,0 L900,82 C720,28 530,106 360,54 C180,14 80,88 0,56 Z;
       M0,0 L900,0 L900,68 C740,108 560,22 380,72 C210,112 90,44 0,76 Z"/>
   </path>
   <path d="M0,0 L900,0 L900,52 C720,92 540,12 340,56 C170,92 70,28 0,58 Z" fill="url(#waveGrad1)">
-    <animate attributeName="d" dur="5s" repeatCount="indefinite" values="
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="
       M0,0 L900,0 L900,52 C720,92 540,12 340,56 C170,92 70,28 0,58 Z;
       M0,0 L900,0 L900,42 C700,14 520,88 320,42 C160,8 60,76 0,44 Z;
       M0,0 L900,0 L900,52 C720,92 540,12 340,56 C170,92 70,28 0,58 Z"/>
