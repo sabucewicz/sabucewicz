@@ -76,10 +76,10 @@
 </details>
 
 <details>
-  <summary><strong>IT Support &amp; Cybersecurity</strong> <sub>Upcoming</sub></summary>
+  <summary><strong>IT Support &amp; Cybersecurity</strong> <sub>1 project</sub></summary>
 
 <table>
-  <tr><td width="235"><strong>Security &amp; Admin Scripts</strong></td><td>Labs &amp; tooling coming soon</td></tr>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/domwatch"><strong>domwatch</strong></a></td><td>Passive link-safety &amp; domain security CLI</td></tr>
 </table>
 
 </details>
