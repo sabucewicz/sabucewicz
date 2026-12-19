@@ -42,8 +42,7 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 — Cisco Networking Academy</a></strong> · Nov 2026<br />
-      <sub>In Progress: Cisco NetAcad <em>Python Essentials 2</em>, <em>Networking</em>, <em>Linux</em> · Award: <em>Gigathon 2024</em> 2nd Stage Qualifier</sub>
+      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 — Cisco Networking Academy</a></strong> · Nov 2026
     </td>
   </tr>
 </table>
