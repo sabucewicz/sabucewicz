@@ -54,7 +54,7 @@
 
 ### Projects
 
-<details open>
+<details>
   <summary><strong>Web Applications</strong> <sub>4 projects</sub></summary>
 
 <table>
@@ -66,7 +66,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary><strong>Mobile Applications</strong> <sub>1 project</sub></summary>
 
 <table>
