@@ -55,22 +55,22 @@
 ### Projects
 
 <details>
-  <summary><strong>Web Applications</strong> <sub>4 projects</sub></summary>
+  <summary><strong>Web Applications</strong> <sub>2 projects</sub></summary>
 
 <table>
   <tr><td width="235"><a href="https://tutedoflow.pl"><strong>TutedoFlow</strong></a></td><td>Tutoring &amp; learning SaaS PWA</td></tr>
   <tr><td width="235"><a href="https://sabucewicz.github.io/coffehouse_web/"><strong>Kawonia Website</strong></a></td><td>Coffee &amp; flower shop website</td></tr>
-  <tr><td width="235"><a href="https://github.com/sabucewicz/czasoplaca"><strong>CzasoPłaca</strong></a></td><td>Work-hours &amp; pay tracker PWA</td></tr>
-  <tr><td width="235"><a href="https://github.com/sabucewicz/wydatki_app"><strong>Wydatki Miesięczne</strong></a></td><td>Monthly expense budget tracker</td></tr>
 </table>
 
 </details>
 
 <details>
-  <summary><strong>Mobile Applications</strong> <sub>1 project</sub></summary>
+  <summary><strong>Mobile Applications</strong> <sub>3 projects</sub></summary>
 
 <table>
   <tr><td width="235"><a href="https://github.com/sabucewicz/our_app_demo"><strong>Custom Couple Dashboard</strong></a></td><td>Cross-platform Flutter mobile app</td></tr>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/czasoplaca"><strong>CzasoPłaca</strong></a></td><td>Work-hours &amp; pay tracker PWA</td></tr>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/wydatki_app"><strong>Wydatki Miesięczne</strong></a></td><td>Monthly expense budget tracker</td></tr>
 </table>
 
 </details>
