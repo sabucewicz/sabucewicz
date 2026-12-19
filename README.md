@@ -25,17 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/stanislaw-abucewicz/"><img src="https://img.shields.io/badge/LINKEDIN-0B1016?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>&nbsp;<a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url"><img src="https://img.shields.io/badge/CREDLY-0B1016?style=for-the-badge&logo=credly&logoColor=10B981" alt="Credly" /></a>&nbsp;<a href="https://tutedoflow.pl"><img src="https://img.shields.io/badge/TUTEDOFLOW-0B1016?style=for-the-badge&logo=terminal&logoColor=10B981" alt="TutedoFlow" /></a>&nbsp;<a href="mailto:stan.abucewicz@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1016?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/stanislaw-abucewicz/"><img src="https://img.shields.io/badge/LinkedIn-stanislaw--abucewicz-0B1016?style=for-the-badge&labelColor=0EA5E9&color=0B1016" alt="LinkedIn" /></a>
 </p>
-
----
-
-### About
-
-- **Studying:** Applied Computer Science at **Uniwersytet DSW Ideis Kraków**
-- **Focus:** Developing in **IT Support** & **Cybersecurity** (systems administration, networking, troubleshooting, and security fundamentals)
-- **Practice:** Linux (`Kali`, `WSL2`), Windows, LAN basics, scripting (`Python`, `Bash`, `PowerShell`), TryHackMe, Hack The Box, and Cisco Networking Academy
-- **Experience:** IT, Computer Science & Mathematics Tutor (`Oct 2025 – Present`, INF.02 / INF.03 exam prep)
 
 ---
 
@@ -59,11 +50,29 @@
 
 ### Projects
 
-- [**TutedoFlow**](https://tutedoflow.pl) *(Private)* — Full-stack SaaS PWA for tutors & students (`Node.js >=20`, Firestore RBAC, server-side grading, HMAC Stripe webhooks, WebRTC whiteboard, 163 tests)
-- [**Kawonia Website**](https://sabucewicz.github.io/coffehouse_web/) — Multi-page static site for a local coffee & flower shop (`HTML`, `CSS`, `JavaScript`, SEO)
-- [**CzasoPłaca**](https://github.com/sabucewicz/czasoplaca) — Responsive PWA for live work-hour & earnings tracking (`React`, `TypeScript`, `Vite`, `Tailwind`)
-- [**Wydatki Miesięczne**](https://github.com/sabucewicz/wydatki_app) — Mobile-first PWA for monthly category budget tracking (`HTML`, `CSS`, `JavaScript`)
-- [**Custom Couple Dashboard**](https://github.com/sabucewicz/our_app_demo) — Cross-platform mobile app demo (`Flutter`, `Dart`, Firebase Firestore)
+<details open>
+  <summary><strong>Web Applications</strong> <sub>4 projects</sub></summary>
+
+- [TutedoFlow](https://tutedoflow.pl) *Full-stack SaaS PWA for tutors & students (`Node.js >=20`, Firestore RBAC, server-side grading, HMAC Stripe webhooks, WebRTC whiteboard)*
+- [Kawonia Website](https://sabucewicz.github.io/coffehouse_web/) *Multi-page responsive website for a local coffee & flower shop (`HTML`, `CSS`, `JavaScript`, SEO)*
+- [CzasoPłaca](https://github.com/sabucewicz/czasoplaca) *Responsive PWA for live work-hour & earnings tracking (`React`, `TypeScript`, `Vite`, `Tailwind`)*
+- [Wydatki Miesięczne](https://github.com/sabucewicz/wydatki_app) *Mobile-first PWA for monthly category budget tracking (`HTML`, `CSS`, `JavaScript`)*
+
+</details>
+
+<details open>
+  <summary><strong>Mobile Applications</strong> <sub>1 project</sub></summary>
+
+- [Custom Couple Dashboard](https://github.com/sabucewicz/our_app_demo) *Cross-platform mobile app demo (`Flutter`, `Dart`, Firebase Firestore)*
+
+</details>
+
+<details>
+  <summary><strong>IT Support &amp; Cybersecurity</strong> <sub>Upcoming</sub></summary>
+
+- *Scripts, system administration tools, and security lab write-ups coming soon.*
+
+</details>
 
 <p align="center">
   <img src="./assets/wave-bottom.svg" alt="Footer wave" width="100%" />

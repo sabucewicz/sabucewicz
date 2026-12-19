@@ -1,9 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" preserveAspectRatio="none" role="img" aria-label="Footer Wave">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="98" viewBox="0 0 900 98" preserveAspectRatio="none" role="img" aria-label="Footer Wave">
   <defs>
     <linearGradient id="bWaveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="50%" stop-color="#0EA5E9"/>
-      <stop offset="100%" stop-color="#0F4C5C"/>
+      <stop offset="0%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#0EA5E9;#0F4C5C;#10B981" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#0EA5E9">
+        <animate attributeName="stop-color" values="#0EA5E9;#14B8A6;#38BDF8;#0EA5E9" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0F4C5C">
+        <animate attributeName="stop-color" values="#0F4C5C;#10B981;#0284C7;#0F4C5C" dur="10s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <linearGradient id="bWaveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.45"/>
@@ -11,16 +17,16 @@
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0.5"/>
     </linearGradient>
   </defs>
-  <path d="M0,96 L900,96 L900,34 C740,-4 560,72 380,30 C210,-8 90,54 0,28 Z" fill="url(#bWaveGrad2)">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
-      M0,96 L900,96 L900,34 C740,-4 560,72 380,30 C210,-8 90,54 0,28 Z;
-      M0,96 L900,96 L900,24 C720,66 530,-4 360,40 C180,78 80,14 0,40 Z;
-      M0,96 L900,96 L900,34 C740,-4 560,72 380,30 C210,-8 90,54 0,28 Z"/>
+  <path d="M0,98 L900,98 L900,32 C740,-6 560,76 380,28 C210,-10 90,56 0,26 Z" fill="url(#bWaveGrad2)">
+    <animate attributeName="d" dur="6.5s" repeatCount="indefinite" values="
+      M0,98 L900,98 L900,32 C740,-6 560,76 380,28 C210,-10 90,56 0,26 Z;
+      M0,98 L900,98 L900,20 C720,70 530,-6 360,42 C180,82 80,12 0,42 Z;
+      M0,98 L900,98 L900,32 C740,-6 560,76 380,28 C210,-10 90,56 0,26 Z"/>
   </path>
-  <path d="M0,96 L900,96 L900,46 C720,12 540,82 340,42 C170,10 70,64 0,42 Z" fill="url(#bWaveGrad1)">
-    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
-      M0,96 L900,96 L900,46 C720,12 540,82 340,42 C170,10 70,64 0,42 Z;
-      M0,96 L900,96 L900,54 C700,78 520,14 320,52 C160,84 60,26 0,50 Z;
-      M0,96 L900,96 L900,46 C720,12 540,82 340,42 C170,10 70,64 0,42 Z"/>
+  <path d="M0,98 L900,98 L900,46 C720,10 540,86 340,42 C170,8 70,68 0,42 Z" fill="url(#bWaveGrad1)">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite" values="
+      M0,98 L900,98 L900,46 C720,10 540,86 340,42 C170,8 70,68 0,42 Z;
+      M0,98 L900,98 L900,56 C700,82 520,12 320,54 C160,88 60,24 0,52 Z;
+      M0,98 L900,98 L900,46 C720,10 540,86 340,42 C170,8 70,68 0,42 Z"/>
   </path>
 </svg>
