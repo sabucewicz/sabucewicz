@@ -6,10 +6,6 @@
   <img src="./assets/typing-header.svg" alt="Stanisław Abucewicz - Applied CS Student, IT Support & Cybersecurity" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sabucewicz&style=flat-square&color=10B981&labelColor=0B1016&label=PROFILE+VISITS" alt="Profile Visits" />
-</p>
-
 <br />
 
 <p align="center">
