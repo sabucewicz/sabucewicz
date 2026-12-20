@@ -219,8 +219,8 @@ def build_wave_bottom() -> str:
 def build_typing_header() -> str:
     lines = [
         ("Applied CS Student @ Uniwersytet DSW Ideis Kraków", 0.0, 0.33),
-        ("IT Support & Cybersecurity · Systems & Networking", 0.33, 0.66),
-        ("Linux (Kali / WSL2) · Python · Bash · PowerShell", 0.66, 1.0),
+        ("IT Support & Cybersecurity | Systems & Networking", 0.33, 0.66),
+        ("Linux (Kali / WSL2), Python, Bash, PowerShell", 0.66, 1.0),
     ]
     animated_lines = []
     for text, t_start, t_end in lines:
@@ -233,7 +233,7 @@ def build_typing_header() -> str:
             f'</g>'
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-label="Stanisław Abucewicz — Applied CS Student, IT Support and Cybersecurity">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-label="Stanisław Abucewicz - Applied CS Student, IT Support and Cybersecurity">
   <defs>
     <linearGradient id="subGlow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
@@ -266,7 +266,7 @@ def build_typing_header() -> str:
 
   <circle cx="315" cy="20" r="3.5" fill="none" stroke="#10B981" stroke-width="1.2" class="ringExpand"/>
   <circle cx="315" cy="20" r="3.5" fill="#10B981" class="pulseDot"/>
-  <text x="456" y="24" text-anchor="middle" font-family="{MONO_FONT}" font-size="12.5" fill="#38BDF8" letter-spacing="1.4">@sabucewicz · Kraków, Poland</text>
+  <text x="456" y="24" text-anchor="middle" font-family="{MONO_FONT}" font-size="12.5" fill="#38BDF8" letter-spacing="1.4">@sabucewicz | Kraków, Poland</text>
 
   <text x="450" y="60" text-anchor="middle" font-family="{SANS_FONT}" font-size="31" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">Hi, I'm Stanisław Abucewicz</text>
 
@@ -504,7 +504,7 @@ def build_dashboard_row2(data: dict) -> str:
     if lr_start and lr_end:
         s_fmt = dt.datetime.strptime(lr_start, "%Y-%m-%d").strftime("%b %d")
         e_fmt = dt.datetime.strptime(lr_end, "%Y-%m-%d").strftime("%b %d")
-        lr_label = f"{s_fmt} – {e_fmt}"
+        lr_label = f"{s_fmt} - {e_fmt}"
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="186" viewBox="0 0 900 186" role="img" aria-label="Contribution Timeline and Streak">
   <defs>

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/typing-header.svg" alt="Stanisław Abucewicz — Applied CS Student, IT Support & Cybersecurity" width="100%" />
+  <img src="./assets/typing-header.svg" alt="Stanisław Abucewicz - Applied CS Student, IT Support & Cybersecurity" width="100%" />
 </p>
 
 <p align="center">
@@ -37,12 +37,22 @@
 <table>
   <tr>
     <td width="104" align="center">
+      <a href="https://www.credly.com/badges/6ab0a9f6-c576-462e-a2f2-f72ec3c61935">
+        <img src="./assets/cisco-linux-essentials.png" width="88" alt="Cisco Linux Essentials Badge" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://www.credly.com/badges/6ab0a9f6-c576-462e-a2f2-f72ec3c61935">Linux Essentials - Cisco Networking Academy</a></strong> (Dec 2026)
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center">
       <a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">
         <img src="./assets/cisco-python-essentials-1.png" width="88" alt="Cisco Python Essentials 1 Badge" />
       </a>
     </td>
     <td>
-      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 — Cisco Networking Academy</a></strong> · Nov 2026
+      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 - Cisco Networking Academy</a></strong> (Nov 2026)
     </td>
   </tr>
 </table>
