@@ -42,7 +42,7 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://www.credly.com/badges/6ab0a9f6-c576-462e-a2f2-f72ec3c61935">Linux Essentials - Cisco Networking Academy</a></strong> (Dec 2026)
+      <strong><a href="https://www.credly.com/badges/6ab0a9f6-c576-462e-a2f2-f72ec3c61935">Linux Essentials - Cisco Networking Academy</a></strong>
     </td>
   </tr>
   <tr>
@@ -52,7 +52,7 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 - Cisco Networking Academy</a></strong> (Nov 2026)
+      <strong><a href="https://www.credly.com/badges/d611b17a-21c0-4492-a619-e31a1013ee33/public_url">Python Essentials 1 - Cisco Networking Academy</a></strong>
     </td>
   </tr>
 </table>
