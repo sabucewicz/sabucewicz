@@ -219,8 +219,8 @@ def build_wave_bottom() -> str:
 def build_typing_header() -> str:
     lines = [
         ("Applied CS Student @ Uniwersytet DSW Ideis Kraków", 0.0, 0.33),
-        ("IT Support & Cybersecurity | Systems & Networking", 0.33, 0.66),
-        ("Linux (Kali / WSL2), Python, Bash, PowerShell", 0.66, 1.0),
+        ("IT Support & Cybersecurity | Python & Linux Certified", 0.33, 0.66),
+        ("Python, Linux, Bash, TypeScript, Node.js", 0.66, 1.0),
     ]
     animated_lines = []
     for text, t_start, t_end in lines:

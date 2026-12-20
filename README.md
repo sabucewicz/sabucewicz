@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,kali,windows,bash,powershell,py,ts,js,nodejs,firebase,git,react&theme=dark" alt="Tech Stack" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,linux,bash,js,ts,nodejs,react,firebase,git&theme=dark" alt="Tech Stack" /></a>
 </p>
 
 <p align="center">
