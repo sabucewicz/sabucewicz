@@ -21,10 +21,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/stanislaw-abucewicz/"><img src="https://img.shields.io/badge/LinkedIn-stanislaw--abucewicz-0B1016?style=for-the-badge&labelColor=0EA5E9&color=0B1016" alt="LinkedIn" /></a>
-</p>
-
-<p align="center">
   <img src="./assets/pulse-divider.svg" alt="Divider" width="100%" />
 </p>
 
