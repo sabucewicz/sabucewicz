@@ -29,6 +29,16 @@
 <table>
   <tr>
     <td width="104" align="center">
+      <a href="https://www.credly.com/badges/8e554ca4-3943-43ed-9927-9b52ee84ca3a">
+        <img src="./assets/cisco-introduction-to-cybersecurity.png" width="88" alt="Cisco Introduction to Cybersecurity Badge" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://www.credly.com/badges/8e554ca4-3943-43ed-9927-9b52ee84ca3a">Introduction to Cybersecurity - Cisco Networking Academy</a></strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center">
       <a href="https://www.credly.com/badges/6ab0a9f6-c576-462e-a2f2-f72ec3c61935">
         <img src="./assets/cisco-linux-essentials.png" width="88" alt="Cisco Linux Essentials Badge" />
       </a>
