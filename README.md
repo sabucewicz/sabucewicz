@@ -95,6 +95,15 @@
 
 </details>
 
+<details>
+  <summary><strong>Game Development</strong> <sub>1 project</sub></summary>
+
+<table>
+  <tr><td width="235"><a href="https://github.com/sabucewicz/solmara"><strong>Solmara</strong></a></td><td>3D open-world tropical neo-noir game (Godot 4.8 Forward+)</td></tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="./assets/wave-bottom.svg" alt="Footer wave" width="100%" />
 </p>
